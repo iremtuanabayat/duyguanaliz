@@ -1,0 +1,6 @@
+{
+  "name": "AffectVision - Gerçek Zamanlı Duygu ve Davranış Analizi",
+  "description": "MediaPipe Face Mesh, Mikro-Mimik, Baş Açısı, Göz Teması ve Yapay Zekâ Destekli Gerçek Zamanlı Duygu & Davranış Analiz Sistemi",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
